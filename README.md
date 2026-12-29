@@ -6,6 +6,7 @@
 
 <p align="center"><a href="https://lamerd21.github.io/aparat-speed/"><img src="button.svg" width="160" alt="✨ نصب"></a></p>
 
+
 ![پیش‌نمایش](preview.svg)
 
 ## چرا؟
