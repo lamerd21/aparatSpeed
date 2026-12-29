@@ -4,7 +4,7 @@
 
 سرعت پخش ویدیوهای آپارات را از **0.1x تا 5x** تغییر دهید؛ بدون نصب افزونه.
 
-<p align="center"><a href="https://USERNAME.github.io/aparat-speed/"><img src="https://img.shields.io/badge/%E2%9A%A1_%D9%86%D8%B5%D8%A8_%D8%A7%D8%B2_%D8%B5%D9%81%D8%AD%D9%87%E2%80%8C%DB%8C_%D9%88%D8%A8-e0145f?style=for-the-badge" alt="نصب از صفحه‌ی وب" height="48"></a></p>
+<p align="center"><a href="https://USERNAME.github.io/aparat-speed/"><img src="button.svg" width="360" alt="🚀 نصب از صفحه‌ی وب"></a></p>
 
 ![پیش‌نمایش](preview.svg)
 
