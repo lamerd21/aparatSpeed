@@ -1,0 +1,21 @@
+javascript:(()=>{
+window.spdClose?.();
+let r=1;
+const make=(tag,props)=>Object.assign(document.createElement(tag),props);
+const box=make('div',{dir:'ltr'});
+box.style.cssText='position:fixed;top:10px;left:0;right:0;margin:auto;width:max-content;z-index:2147483647;display:flex;gap:10px;align-items:center;padding:10px 14px;background:#222;color:#fff;border-radius:12px;font:14px sans-serif;box-shadow:0 4px 16px #0008';
+const s=make('input',{type:'range',min:0.1,max:5,step:0.1,value:1});
+s.style.width='240px';
+const t=make('b',{textContent:'1.0x'});
+t.style.minWidth='40px';
+const apply=()=>document.querySelectorAll('video').forEach(v=>{if(v.playbackRate!==r){v.defaultPlaybackRate=r;v.playbackRate=r;}});
+const set=x=>{r=+x;s.value=r;t.textContent=r.toFixed(1)+'x';apply();};
+const events=['play','playing','ratechange','loadedmetadata'];
+const move=()=>(document.fullscreenElement||document.body).appendChild(box);
+window.spdClose=()=>{set(1);events.forEach(e=>document.removeEventListener(e,apply,true));document.removeEventListener('fullscreenchange',move);box.remove();};
+s.oninput=()=>set(s.value);
+box.append(s,t,make('button',{textContent:'1x',onclick:()=>set(1)}),make('button',{textContent:'✕',onclick:()=>window.spdClose()}));
+events.forEach(e=>document.addEventListener(e,apply,true));
+document.addEventListener('fullscreenchange',move);
+move();
+})();
